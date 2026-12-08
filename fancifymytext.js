@@ -19,12 +19,17 @@ function boring(){
     text.style.textTransform = "revert"
     text.style.color = "revert"
     text.style.textDecoration = "revert"
+    
+    var str = text.value;
+    var parts = str.split("-Moo");
+    str = parts.join("");
+    text.value = str;
+
 }
 function moo(){
     text.style.textTransform = "uppercase";
     var str = text.value;
     var parts = str.split(".");
     str = parts.join("-Moo.");
-    console.log(str);
     text.value = str;
 }
